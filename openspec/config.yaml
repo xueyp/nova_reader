@@ -1,0 +1,29 @@
+# OpenSpec Configuration for PaiPai Novel Reader
+schema: "1.0"
+project:
+  name: "paipai-novel-reader"
+  display_name: "PaiPai Novel Reader (派派小说阅读器)"
+  description: "Cross-platform desktop e-book and document reader with integrated media playback"
+  version: "0.1.0"
+
+profiles:
+  default:
+    spec_dir: "specs"
+    changes_dir: "changes"
+    archive_dir: "archive"
+
+domains:
+  - file-format
+  - display
+  - reading
+  - library
+  - editor
+  - media
+  - shortcuts
+  - ui
+  - non-functional
+
+conventions:
+  language: "en"
+  scenario_format: "given-when-then"
+  priority_labels: ["P0", "P1", "P2"]

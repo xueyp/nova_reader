@@ -1,0 +1,37 @@
+# Build artifacts
+build/
+bundle/
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Virtual environment
+venv/
+.env
+.venv
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# Display config (user-specific, generated at runtime)
+display.json
+
+# Database (user-specific, generated at runtime)
+nova.db
+
+
+# OpenCode configurations
+.opencode/

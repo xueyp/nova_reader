@@ -1,0 +1,15 @@
+{
+  "name": "nova_reader",
+  "version": "1.0.0",
+  "main": "src/main/main.py",
+  "scripts": {
+    "start": "python3 src/main/main.py",
+    "build": "mkdir -p dist && cp -r src/* dist/",
+    "build:linux": "bash bundle/build.sh",
+    "build:windows": "python -m PyInstaller --distpath bundle/dist --workpath build bundle/nova_reader.spec"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
